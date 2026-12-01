@@ -393,8 +393,8 @@ The patch is ready when:
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
-| v9.\*.\* | v9.\*.\* | Yes |
-| v8.\*.\* | v8.\*.\* | On demand |
+| v9.\*.\*       | v9.\*.\*                | Yes        |
+| v8.\*.\*       | v8.\*.\*                | On demand  |
 | v7.\*.\*       | v7.\*.\*                | On demand  |
 | v6.\*.\*       | v6.\*.\*                | On demand  |
 
