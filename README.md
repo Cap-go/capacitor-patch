@@ -17,7 +17,7 @@ Apply vetted fixes to Capacitor without waiting for upstream releases. This pack
   <h2>
     <a href="https://capgo.app/register/?ref=plugin_capacitor_patch">➡️ Get started for free</a>
   </h2>
-  <p>14-day unlimited free trial. No credit card required</p>
+  <p>14-day free trial</p>
 </div>
 
 > 🤖 **Building with an AI coding agent?** Install [Capgo skills](https://capgo.app/skills/?ref=plugin_capacitor_patch) so Claude Code, Codex, Cursor, Copilot, or Gemini CLI know how to install and use `@capgo/capacitor-patch` in your Capacitor app: `npx skills add Cap-go/capgo-skills`. Then ask your agent: _"Add @capgo/capacitor-patch to my Capacitor app and wire it up."_ [Agent setup guides](https://capgo.app/agents/?ref=plugin_capacitor_patch) · [Hosted MCP](https://capgo.app/docs/ai/mcp/?ref=plugin_capacitor_patch)
@@ -393,9 +393,23 @@ The patch is ready when:
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
-| v8.\*.\*       | v8.\*.\*                | Yes        |
+| v9.\*.\*       | v9.\*.\*                | Yes        |
+| v8.\*.\*       | v8.\*.\*                | On demand  |
 | v7.\*.\*       | v7.\*.\*                | On demand  |
 | v6.\*.\*       | v6.\*.\*                | On demand  |
+
+## Migrating from v8 to v9
+
+v9 of `@capgo/capacitor-patch` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
+
+```bash
+npm install @capacitor/core@^9.0.0 @capacitor/cli@^9.0.0 @capgo/capacitor-patch@^9.0.0
+npx cap sync
+```
+
+Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compileSdk 37. Follow the official [Capacitor 9 update guide](https://capacitorjs.com/docs/updating/9-0) for the app side changes.
+
+No plugin API was removed: the JavaScript API of v9 is the same as v8.
 
 ## Development
 
